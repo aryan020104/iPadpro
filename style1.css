@@ -1,0 +1,65 @@
+.container {
+    margin: auto;
+    width: 45%;
+    margin-top: 10%;
+    background-color: rgba(255,255,255,0.75);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.container > h1 {
+    text-align: center;
+}
+.container3 > h1 {
+    text-align: center;
+}
+.container4 > h1 {
+    text-align: center;
+}
+.container5 > h1 {
+    text-align: center;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    background-position: center;
+    background-image: url("https://i.pinimg.com/736x/33/5b/e5/335be572bfc2eed9db0e2de2736f868c.jpg");
+}   
+
+.container3 {
+    margin: auto;
+    width: 45%;
+    margin-top: 7%;
+    background-color: rgba(255,255,255,0.75);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.container4 {
+    margin: auto;
+    width: 75%;
+    margin-top: 2%;
+    background-color: rgba(255,255,255,0.75);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.container5 {
+    margin: auto;
+    width: 45%;
+    margin-top: 5%;
+    background-color: rgba(255,255,255,0.75);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.container4 > img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+.container4 > audio {
+    display: block;
+    margin: 0 auto;
+}
